@@ -1,105 +1,123 @@
-# Aquvaris Design System
+<div align="center">
 
-Design system and interface architecture repository for Aquvaris AI dashboards, operational panels and environmental intelligence systems.
+<img src="https://avatars.githubusercontent.com/u/282925572?s=200&v=4" alt="Aquvaris AI" width="80" style="border-radius: 12px"/>
 
----
+# Aquvaris AI — Design System
 
-## Purpose
+**Sistema de design e arquitetura de interface para a plataforma Aquvaris**
 
-This repository is responsible for the visual language, interface consistency and operational experience of Aquvaris AI.
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)](#)
+[![React](https://img.shields.io/badge/React-Next.js-61DAFB?style=flat&logo=react&logoColor=black)](#)
+[![Tailwind](https://img.shields.io/badge/CSS-Tailwind-06B6D4?style=flat&logo=tailwindcss&logoColor=white)](#)
+[![Status](https://img.shields.io/badge/Status-Em%20desenvolvimento-yellow?style=flat)](#)
 
-The goal is to create intelligent, clean and scalable interfaces for environmental analysis, sustainability monitoring and AI-driven operational systems.
+[← Voltar para a plataforma](https://github.com/aquvarisAI/aquvaris-platform) · [AI Models](https://github.com/aquvarisAI/aquvaris-ai-models) · [Inspection Engine](https://github.com/aquvarisAI/aquvaris-inspection-engine)
 
----
-
-## Core Areas
-
-- Dashboard Architecture
-- UI Components
-- Environmental Panels
-- Operational Interfaces
-- Data Visualization
-- Smart Layout Systems
-- Design Tokens
-- Branding Assets
+</div>
 
 ---
 
-## Interface Goals
+## Sobre este repositório
 
-- Real-world operational clarity
-- High information readability
-- Intelligent dashboard hierarchy
-- Environmental data visualization
-- Modern AI-oriented interfaces
-- Scalable enterprise design patterns
+Este repositório define a **identidade visual, componentes de interface e padrões de design** da plataforma Aquvaris. Garante consistência visual entre todos os módulos — do mapa inteligente aos formulários de inspeção.
 
 ---
 
-## Future Components
+## Responsabilidades
 
-### Dashboards
-- Environmental Monitoring
-- Water Consumption
-- Waste Analysis
-- Emissions Tracking
-- Sustainability Scoring
-- Operational Alerts
-
----
-
-### UI Components
-- Cards
-- Tables
-- Sidebars
-- Charts
-- Status Indicators
-- Alert Systems
-- Interactive Maps
+| Módulo | Descrição |
+|--------|-----------|
+| **Tokens de design** | Cores, tipografia, espaçamento e bordas padronizados |
+| **Componentes base** | Botões, inputs, cards, badges, tabelas e modais |
+| **Componentes de dados** | Gráficos, indicadores, gauges e mapas de calor |
+| **Layout e navegação** | Sidebar, header, breadcrumbs e estrutura de páginas |
+| **Tema ambiental** | Paleta de cores e ícones específicos para dados ambientais |
 
 ---
 
-## Design Principles
+## Paleta de cores
 
-- Minimal and intelligent
-- Operational-first
-- Data-oriented
-- High visual hierarchy
-- Enterprise-ready interfaces
-- Real-time readability
-
----
-
-## Visual Identity
-
-### Primary Colors
-
-- Deep Navy
-- AI Blue
-- Aqua Green
-- Clean White
+| Nome | Hex | Uso |
+|------|-----|-----|
+| `aquvaris-green` | `#1D9E75` | Primária — status normal, aprovado |
+| `aquvaris-blue` | `#185FA5` | Informação — dados, métricas |
+| `aquvaris-amber` | `#BA7517` | Atenção — alertas moderados |
+| `aquvaris-red` | `#A32D2D` | Crítico — anomalias, risco alto |
+| `aquvaris-dark` | `#1E2327` | Fundo principal |
+| `aquvaris-surface` | `#2C3137` | Cards e painéis |
 
 ---
 
-## Tech Stack
+## Componentes planejados
 
-- React
-- Next.js
-- Tailwind CSS
-- TypeScript
-- Figma
-- Mapbox
-- Recharts
+```
+components/
+├── base/
+│   ├── Button/           ← ações primárias e secundárias
+│   ├── Badge/            ← status (normal · atenção · crítico)
+│   ├── Card/             ← containers de dados
+│   └── Input/            ← formulários de inspeção
+├── data/
+│   ├── MetricCard/       ← indicadores com valor e tendência
+│   ├── AlertBanner/      ← alertas ambientais
+│   ├── ScoreGauge/       ← pontuação de conformidade
+│   └── TrendChart/       ← gráficos de série temporal
+├── layout/
+│   ├── Sidebar/          ← navegação principal
+│   ├── Header/           ← barra superior
+│   └── PageWrapper/      ← estrutura de páginas
+└── map/
+    ├── MapLayer/         ← camadas de análise territorial
+    └── MarkerCluster/    ← agrupamento de ativos no mapa
+```
 
 ---
 
-## Status
+## Princípios de design
 
-Early-stage interface architecture and visual system development.
+**Clareza operacional** — interfaces para tomada de decisão devem ser rápidas de ler. Dados críticos em destaque, sem ruído visual.
+
+**Hierarquia de risco** — vermelho para crítico, âmbar para atenção, verde para normal. Consistente em todos os módulos.
+
+**Densidade informacional** — dashboards ambientais precisam mostrar muitos dados. Componentes compactos e escaneáveis.
+
+**Responsivo para campo** — formulários de inspeção são usados em tablets e celulares. Mobile-first nos componentes do Inspection Engine.
 
 ---
 
-## Organization
+## Stack técnica
 
-Aquvaris AI  
-Environmental Intelligence Systems
+| Camada | Tecnologia |
+|--------|-----------|
+| Framework | React + Next.js + TypeScript |
+| Estilização | Tailwind CSS |
+| Ícones | Lucide React |
+| Documentação | Storybook (planejado) |
+
+---
+
+## Roadmap
+
+- [x] Estrutura do repositório
+- [ ] Tokens de design (cores, tipografia, espaçamento)
+- [ ] Componentes base (Button, Badge, Card, Input)
+- [ ] Componentes de dados (MetricCard, AlertBanner, ScoreGauge)
+- [ ] Componentes de mapa (MapLayer, MarkerCluster)
+- [ ] Documentação com Storybook
+- [ ] Integração com aquvaris-platform
+
+---
+
+## Fundadora
+
+**Bruna Preschadt de Oliveira** — Data Engineer & AI Developer
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bruna%20Preschadt-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/bruna-preschadt-de-oliveira-1550ab1ab/)
+[![GitHub](https://img.shields.io/badge/GitHub-bpreschac--gif-181717?style=flat&logo=github)](https://github.com/bpreschac-gif)
+[![Kaggle](https://img.shields.io/badge/Kaggle-brunapreschadt-20BEFF?style=flat&logo=kaggle)](https://www.kaggle.com/brunapreschadt)
+
+---
+
+<div align="center">
+<sub>Aquvaris AI © 2025 · Inteligência ambiental e operacional · Brasil</sub>
+</div>
